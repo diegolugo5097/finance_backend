@@ -1,0 +1,98 @@
+{
+  "perfil": {
+    "username": "lugot818",
+    "nombre": "Diego Lugo",
+    "email": ""
+  },
+  "ingresos": {
+    "mensual": 6060000
+  },
+  "deudas": [
+    {
+      "id": 1778702704552,
+      "nombre": "tarjeta Nu",
+      "saldo": 1606015,
+      "cuota": 157507,
+      "interes": 0,
+      "tipo": "tc"
+    },
+    {
+      "id": 1778702895536,
+      "nombre": "CfMoto",
+      "saldo": 37016084,
+      "cuota": 1365512,
+      "interes": 0,
+      "tipo": "tc"
+    }
+  ],
+  "gastos": [
+    {
+      "id": 1778702944120,
+      "nombre": "Mensualidad de mi Mamá",
+      "monto": 800000,
+      "categoria": "arriendo"
+    },
+    {
+      "id": 1778702962600,
+      "nombre": "Arriendo",
+      "monto": 755000,
+      "categoria": "arriendo"
+    },
+    {
+      "id": 1778702989374,
+      "nombre": "Gatas",
+      "monto": 70000,
+      "categoria": "otro"
+    },
+    {
+      "id": 1778703008506,
+      "nombre": "Servicios",
+      "monto": 200000,
+      "categoria": "servicios"
+    },
+    {
+      "id": 1778703024218,
+      "nombre": "Internet + Celular",
+      "monto": 130000,
+      "categoria": "servicios"
+    },
+    {
+      "id": 1778703040974,
+      "nombre": "Aseo",
+      "monto": 60000,
+      "categoria": "mercado"
+    },
+    {
+      "id": 1778703068970,
+      "nombre": "Mercado",
+      "monto": 400000,
+      "categoria": "mercado"
+    }
+  ],
+  "colchon": {
+    "meta": 0,
+    "actual": 0,
+    "mensualAhorro": 0,
+    "mesesCubrir": 3
+  },
+  "metas": [],
+  "retiros": {
+    "montoPorRetiro": 0,
+    "nRetirosMes": 4
+  },
+  "historial": [
+    {
+      "mes": "2026-04",
+      "ingreso": 6060000,
+      "gastos": 0,
+      "deudas": 0,
+      "metas": 0,
+      "ahorro": 6060000,
+      "colchon": 0,
+      "detalleGastos": [],
+      "detalleDeudas": [],
+      "detalleMetas": []
+    }
+  ],
+  "ultimaVisita": "2026-05-13"
+}
