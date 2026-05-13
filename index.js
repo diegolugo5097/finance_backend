@@ -18,7 +18,7 @@ if (!fs.existsSync(dataDir)) fs.mkdirSync(dataDir);
 const usersFile = path.join(__dirname, "data", "users.json");
 if (!fs.existsSync(usersFile)) fs.writeFileSync(usersFile, JSON.stringify([]));
 
-app.use(cors({ origin: "http://localhost:5173" }));
+app.use(cors({ origin: "https://app-personal-finance.netlify.app" }));
 app.use(express.json());
 
 app.use("/api/auth", authRoutes);
